@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automata-bench"
+version = "0.1.0"
+description = "Public verifier and evaluation harness for AutomataBench."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "AutomataBench"}]
+dependencies = []
+
+[project.scripts]
+automata-bench = "automata_bench.eval:main"
+automata-bench-baseline = "automata_bench.baseline_solver:main"
+automata-bench-visualize = "automata_bench.visualize:main"
+automata-bench-verify = "automata_bench.verifier:main"
+
+[tool.setuptools.packages.find]
+include = ["automata_bench*"]
