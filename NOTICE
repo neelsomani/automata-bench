@@ -1,0 +1,18 @@
+AutomataBench
+Copyright 2026 AutomataBench contributors
+
+The Apache License 2.0 in LICENSE applies only to source code in this public
+repository, including code under automata_bench/, examples/, and scripts/ when
+present.
+
+The Creative Commons Attribution 4.0 International license in DATA_LICENSE
+applies only to public dataset files and public benchmark documentation,
+including public data under data/ and public docs under docs/.
+
+The AutomataBench name, logo, website, official leaderboard, and non-public
+evaluation or data assets are not licensed for reuse under these public
+licenses.
+
+Larger datasets, custom-generated evaluation suites, and commercial licensing
+are available only under a separate commercial agreement or EULA. Contact
+data@automatabench.com.

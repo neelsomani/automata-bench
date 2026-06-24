@@ -1,0 +1,28 @@
+# Local environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Generated local outputs
+predictions.jsonl
+metrics.json
+*.html
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
